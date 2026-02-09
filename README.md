@@ -1,4 +1,4 @@
-# 📊 Análisis de Evasión de Clientes (Churn) - Telecom X
+# Análisis de Evasión de Clientes (Churn) - Telecom X
 
 ## Introducción
 Este proyecto tiene como objetivo analizar el **churn (evasión de clientes)** en Telecom X.  
@@ -49,7 +49,7 @@ El análisis busca identificar patrones y factores que influyen en la decisión 
 - **Matplotlib / Seaborn** para visualización  
 - **Jupyter Notebook** para documentación y análisis interactivo  
 
-## 🚀 Cómo usar este proyecto
+## Cómo usar este proyecto
 1. Clonar el repositorio:  
    ```bash
-   git clone https://github.com/cosayco/alura_telecomx
+   git clone https://github.com/cosayco/alura_telecomx.git
